@@ -6,7 +6,7 @@ Misma familia visual que GLOBAL KPI (Manrope, azul y rojo Venejugos), con modo o
 | Archivo | Para qué sirve |
 |---|---|
 | `index.html` | **Corte del día** (cuadro de seguimiento, indicadores y gráficas) e **Histórico** de cortes registrados. |
-| `admin.html` | **Panel administrativo**: carga de archivos, registro del corte y publicación en GitHub. Llave: **DIGIMARKET2026**. |
+| `admin.html` | **Panel administrativo**: carga de archivos, registro del corte y publicación en GitHub. |
 | `corte.json` (lo crea el panel al publicar) | Último corte procesado (todos los días del archivo de ventas). |
 | `historial.json` | Registros congelados de cada corte. Lo publica el panel administrativo. |
 | `icono.svg` | Ícono de CORTE DE VENTAS. |
